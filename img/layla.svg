@@ -1,0 +1,53 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 300 300" width="300" height="300">
+  <!-- Layla's mark in the default theme. The app draws it itself, in the colours of the active theme: Views/BrandMark.cs -->
+  <mask id="perforation">
+    <rect width="300" height="300" fill="white"/>
+    <circle cx="25" cy="0" r="11.5" fill="black"/>
+    <circle cx="25" cy="300" r="11.5" fill="black"/>
+    <circle cx="0" cy="25" r="11.5" fill="black"/>
+    <circle cx="300" cy="25" r="11.5" fill="black"/>
+    <circle cx="75" cy="0" r="11.5" fill="black"/>
+    <circle cx="75" cy="300" r="11.5" fill="black"/>
+    <circle cx="0" cy="75" r="11.5" fill="black"/>
+    <circle cx="300" cy="75" r="11.5" fill="black"/>
+    <circle cx="125" cy="0" r="11.5" fill="black"/>
+    <circle cx="125" cy="300" r="11.5" fill="black"/>
+    <circle cx="0" cy="125" r="11.5" fill="black"/>
+    <circle cx="300" cy="125" r="11.5" fill="black"/>
+    <circle cx="175" cy="0" r="11.5" fill="black"/>
+    <circle cx="175" cy="300" r="11.5" fill="black"/>
+    <circle cx="0" cy="175" r="11.5" fill="black"/>
+    <circle cx="300" cy="175" r="11.5" fill="black"/>
+    <circle cx="225" cy="0" r="11.5" fill="black"/>
+    <circle cx="225" cy="300" r="11.5" fill="black"/>
+    <circle cx="0" cy="225" r="11.5" fill="black"/>
+    <circle cx="300" cy="225" r="11.5" fill="black"/>
+    <circle cx="275" cy="0" r="11.5" fill="black"/>
+    <circle cx="275" cy="300" r="11.5" fill="black"/>
+    <circle cx="0" cy="275" r="11.5" fill="black"/>
+    <circle cx="300" cy="275" r="11.5" fill="black"/>
+  </mask>
+  <mask id="eclipse">
+    <rect width="300" height="300" fill="white"/>
+    <circle cx="128" cy="163" r="72" fill="black"/>
+  </mask>
+  <rect width="300" height="300" rx="10" fill="#3B8EF0" mask="url(#perforation)"/>
+  <rect x="32" y="32" width="236" height="236" rx="6" fill="#FFFFFF"/>
+  <circle cx="160" cy="141" r="82" fill="#3B8EF0" mask="url(#eclipse)"/>
+  <circle cx="228" cy="74" r="11" fill="#3B8EF0"/>
+  <path transform="translate(62 70)" d="M0 -13 Q1.82 -1.82 13 0 Q1.82 1.82 0 13 Q-1.82 1.82 -13 0 Q-1.82 -1.82 0 -13 Z" fill="#3B8EF0" opacity="0.75"/>
+  <path transform="translate(246 232)" d="M0 -12 Q1.68 -1.68 12 0 Q1.68 1.68 0 12 Q-1.68 1.68 -12 0 Q-1.68 -1.68 0 -12 Z" fill="#3B8EF0" opacity="0.7"/>
+  <path transform="translate(104 178)" d="M0 -10 Q1.4 -1.4 10 0 Q1.4 1.4 0 10 Q-1.4 1.4 -10 0 Q-1.4 -1.4 0 -10 Z" fill="#3B8EF0" opacity="0.6"/>
+  <path transform="translate(252 128)" d="M0 -7 Q0.98 -0.98 7 0 Q0.98 0.98 0 7 Q-0.98 0.98 -7 0 Q-0.98 -0.98 0 -7 Z" fill="#3B8EF0" opacity="0.6"/>
+  <circle cx="96" cy="50" r="3.4" fill="#3B8EF0" opacity="0.55"/>
+  <circle cx="52" cy="116" r="3" fill="#3B8EF0" opacity="0.5"/>
+  <circle cx="56" cy="178" r="3.6" fill="#3B8EF0" opacity="0.6"/>
+  <circle cx="62" cy="242" r="4" fill="#3B8EF0" opacity="0.6"/>
+  <circle cx="112" cy="250" r="3" fill="#3B8EF0" opacity="0.5"/>
+  <circle cx="176" cy="246" r="3.8" fill="#3B8EF0" opacity="0.6"/>
+  <circle cx="216" cy="250" r="3" fill="#3B8EF0" opacity="0.5"/>
+  <circle cx="170" cy="48" r="3" fill="#3B8EF0" opacity="0.5"/>
+  <circle cx="140" cy="148" r="3.2" fill="#3B8EF0" opacity="0.5"/>
+  <circle cx="138" cy="204" r="2.8" fill="#3B8EF0" opacity="0.45"/>
+  <circle cx="254" cy="184" r="3" fill="#3B8EF0" opacity="0.5"/>
+</svg>

@@ -1,0 +1,155 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; img-src 'self'; style-src 'self'; script-src 'self'; font-src 'self'; base-uri 'none'; form-action 'none'">
+<meta name="referrer" content="no-referrer">
+<title>Layla Mail</title>
+<meta name="description" content="A private mail app for Windows, with your calendar, tasks and contacts. Everything is stored encrypted on your own computer.">
+<meta property="og:title" content="Layla Mail">
+<meta property="og:description" content="A private mail app for Windows, with your calendar, tasks and contacts.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://feldzpar.github.io/layla-mail/">
+<meta property="og:image" content="https://feldzpar.github.io/layla-mail/img/card.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#101a4a">
+<link rel="icon" href="favicon.ico" sizes="any"><link rel="icon" href="img/layla.svg" type="image/svg+xml">
+<link rel="preload" href="fonts/PlayfairDisplay-BlackItalic.woff" as="font" type="font/woff" crossorigin>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<a class="skip" href="#main">Skip to the content</a>
+
+<header class="hero" id="top">
+  <svg class="sky" viewBox="0 0 1440 900" preserveAspectRatio="xMaxYMax slice" aria-hidden="true">
+    <defs>
+      <linearGradient id="air" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#0e1746"/><stop offset=".5" stop-color="#2149a3"/><stop offset=".86" stop-color="#5a9ff2"/></linearGradient>
+      <radialGradient id="glow"><stop offset=".3" stop-color="#7fb4ff" stop-opacity=".5"/><stop offset="1" stop-color="#8ebcff" stop-opacity="0"/></radialGradient>
+      <linearGradient id="far" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#3d78d0"/><stop offset="1" stop-color="#68a4f0"/></linearGradient>
+      <linearGradient id="mid" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#2a5ab8"/><stop offset="1" stop-color="#4580d8"/></linearGradient>
+      <linearGradient id="water" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#8cc1fb"/><stop offset="1" stop-color="#346cc9"/></linearGradient>
+      <mask id="eclipse"><rect width="1440" height="900" fill="#fff"/><circle class="shade" cx="1018" cy="289" r="140" fill="#000"/></mask>
+      <g id="star"><path d="M0-13Q1.8-1.8 13 0 1.8 1.8 0 13-1.8 1.8-13 0-1.8-1.8 0-13Z"/></g>
+      <g id="letter"><path d="M0 4 44 0 48 28 4 32Z" fill="#fff"/><path d="M0 4 26 20 44 0" fill="none" stroke="#9dbdec" stroke-width="2" stroke-linejoin="round"/><path d="M4 32 20 16M48 28 30 16" stroke="#c9dcf7" stroke-width="1.6"/></g>
+      <g id="pine"><path d="M0-70 13-40H7L20-14H11L27 14H3V24H-3V14H-27L-11-14H-20L-7-40H-13Z"/></g>
+    </defs>
+    <rect width="1440" height="900" fill="url(#air)"/>
+    <g class="stars" fill="#fff">
+      <use href="#star" x="760" y="120"/><use href="#star" x="905" y="250"/><use href="#star" x="1290" y="430"/><use href="#star" x="560" y="70"/>
+      <circle cx="90" cy="80" r="2.4"/><circle cx="250" cy="45" r="1.8"/><circle cx="400" cy="120" r="2"/><circle cx="640" cy="180" r="2.6"/><circle cx="700" cy="300" r="1.8"/><circle cx="845" cy="60" r="2.2"/><circle cx="880" cy="220" r="1.8"/><circle cx="1000" cy="70" r="2.6"/><circle cx="1240" cy="60" r="2.2"/><circle cx="1390" cy="280" r="2.6"/><circle cx="1350" cy="370" r="1.8"/><circle cx="800" cy="460" r="2"/><circle cx="1120" cy="480" r="2.2"/>
+    </g>
+    <g class="moon">
+    <circle class="glow" cx="1080" cy="246" r="330" fill="url(#glow)"/>
+    <circle cx="1080" cy="246" r="160" fill="#fff6dc" mask="url(#eclipse)"/>
+    <g class="stars" fill="#fff"><circle cx="1005" cy="300" r="2.6"/><circle cx="1050" cy="242" r="2.2"/><use href="#star" x="985" y="225"/><circle cx="1224" cy="106" r="17" fill="#ffc94d"/></g></g>
+    <path d="M0 690 130 630 250 672 420 592 560 655 700 590 860 660 1010 520 1120 580 1270 490 1440 590V760H0Z" fill="url(#far)"/>
+    <path d="M1010 520l45 25-34-3-24 14-22-13Zm260-30 52 31-36-3-30 17-35-21Z" fill="#dcebff"/>
+    <path d="M0 690C160 610 300 640 440 680S760 720 900 680 1230 600 1440 660V790H0Z" fill="url(#mid)"/>
+    <rect y="752" width="1440" height="148" fill="url(#water)"/>
+    <g fill="#fff6dc" opacity=".7"><rect x="1010" y="766" width="150" height="4" rx="2"/><rect x="1040" y="782" width="96" height="4" rx="2"/><rect x="1024" y="798" width="130" height="4" rx="2"/><rect x="1060" y="814" width="64" height="4" rx="2"/></g>
+    <path d="M0 800C180 750 360 762 520 806S700 850 820 900H0Z" fill="#16307a"/><path d="M1440 776C1330 764 1250 792 1180 838S1080 884 1040 900H1440Z" fill="#16307a"/>
+    <g fill="#0f2262"><use href="#pine" x="64" y="782"/><use href="#pine" x="112" y="778"/><use href="#pine" x="430" y="782"/><use href="#pine" x="478" y="798"/><use href="#pine" x="1400" y="762"/></g>
+    <g class="cabin"><path d="M1262 726v-34h14v30" fill="#0f2262"/><path d="m1226 752 48-40 64 40v48h-112Z" fill="#8a3b3f"/><path d="m1274 712 64 40v48h-52v-72Z" fill="#6f2d38"/><path d="m1214 758 60-52 76 50-6 8-70-46-52 48Z" fill="#f4f8ff"/><rect x="1240" y="762" width="24" height="22" fill="#ffc94d"/><path d="M1252 762v22M1240 773h24" stroke="#8a3b3f" stroke-width="2.5"/><rect x="1300" y="766" width="20" height="34" fill="#ffc94d"/><g fill="#0f2262"><use href="#pine" x="1370" y="778"/></g></g>
+    <g class="letters"><use href="#letter" x="760" y="300" transform="rotate(-8 784 316)"/><use href="#letter" x="850" y="400" transform="rotate(6 874 416)"/><use href="#letter" x="770" y="490" transform="rotate(-14 794 506)"/></g>
+  </svg>
+
+  <nav aria-label="Main">
+    <a class="brand" href="#top"><img src="img/layla.svg" width="36" height="36" alt=""><span>Layla</span></a>
+    <span class="links"><a href="#themes">Themes</a><a href="#privacy">Privacy</a><a href="#accounts">Accounts</a><a href="#install">Install</a></span>
+  </nav>
+
+  <div class="words">
+    <h1>Layla</h1>
+    <p class="lead">A private mail app for Windows, with your calendar, tasks and contacts beside it.</p>
+    <p><a class="button" href="https://github.com/Feldzpar/layla-mail/releases/latest/download/Layla-Setup.exe">Download for Windows</a></p>
+    <p class="small">Free to use. Version 1.1.0, 61 MB, for 64-bit Windows 10 and 11.</p>
+  </div>
+</header>
+
+<main id="main">
+  <section class="band look">
+    <h2>Your whole day fits in one window</h2>
+    <p class="intro">All your accounts share one inbox, or keep to their own folders. The person you're reading is always beside the message.</p>
+    <img class="shot" src="img/main.webp" width="1440" height="900" alt="Layla's inbox: folders on the left, a list of messages, an open message about a cabin trip and the sender's contact card.">
+    <dl class="notes">
+      <div><dt>Mail</dt><dd>Folder trees, coloured categories, stars, drafts, and a rich editor for writing.</dd></div>
+      <div><dt>Contacts</dt><dd>Favourites, groups and birthdays, with a set of little portraits to pick from.</dd></div>
+      <div><dt>Tasks</dt><dd>Turn a message into a to-do, with a link back to where it came from.</dd></div>
+      <div><dt>Search and insight</dt><dd>Find old mail quickly, and see who you write with most. It's all worked out on your computer.</dd></div>
+    </dl>
+  </section>
+
+  <section class="band month">
+    <div>
+      <h2>The calendar is already open</h2>
+      <p>Invitations go from the message straight into your month. Keep the day's plan in a side panel while you read, or open the whole calendar.</p>
+      <p>If your mail service has a calendar, Layla can keep the two in step. That stays off until you turn it on.</p>
+    </div>
+    <img class="shot" src="img/calendar.webp" width="1440" height="900" loading="lazy" alt="Layla's calendar showing December, with the day's plan on the right.">
+  </section>
+
+  <section class="band themes" id="themes" data-theme="twinkle">
+    <div class="head">
+      <div><h2>Fifty themes, some of them sensible</h2>
+      <p class="intro">Each has a light and a dark side, and the icon changes colour to match. You can also mix your own, or pick from more than 1,900 Google fonts.</p></div>
+      <p class="caption" id="caption" aria-live="polite"><b>Twinkle</b><span>Goodnight, inbox</span></p>
+    </div>
+    <div class="picks" role="group" aria-label="Try a theme">
+      <button type="button" data-pick="twinkle" aria-pressed="true">Twinkle</button><button type="button" data-pick="sakura" aria-pressed="false">Sakura</button><button type="button" data-pick="synthwave" aria-pressed="false">Synthwave</button><button type="button" data-pick="kittens" aria-pressed="false">Nine Kittens</button><button type="button" data-pick="aurora" aria-pressed="false">Aurora</button><button type="button" data-pick="arabesque" aria-pressed="false">Arabesque</button>
+    </div>
+    <img class="shot" id="themeShot" src="img/twinkle.webp" width="1440" height="900" loading="lazy" alt="Layla in the Twinkle theme">
+  </section>
+
+  <section class="band private" id="privacy">
+    <svg viewBox="0 0 300 300" aria-hidden="true"><defs><mask id="holes"><rect width="300" height="300" fill="#fff"/><g id="dots"></g></mask></defs>
+      <rect width="300" height="300" rx="10" fill="#fff" mask="url(#holes)"/><rect x="32" y="32" width="236" height="236" rx="6" fill="#3b8ef0"/>
+      <path d="M108 140v-28a42 42 0 0 1 84 0v28" fill="none" stroke="#fff" stroke-width="18"/><rect x="84" y="136" width="132" height="98" rx="14" fill="#ffc94d"/><path d="M84 202h132v18a14 14 0 0 1-14 14H98a14 14 0 0 1-14-14Z" fill="#e8a91f"/><circle cx="150" cy="176" r="13" fill="#14235f"/><path d="m144 178-4 30h20l-4-30Z" fill="#14235f"/></svg>
+    <div>
+      <h2>Your mail stays yours</h2>
+      <ul>
+        <li><b>Encrypted on your computer.</b> Messages, contacts and passwords are sealed with AES-256 before they're saved.</li>
+        <li><b>No company in the middle.</b> Layla talks directly to your mail service, always over a secure connection. It has no server of its own.</li>
+        <li><b>Nobody sees you reading.</b> Pictures from the internet stay off until you ask for them, scripts in messages never run, and read receipts are off.</li>
+        <li><b>Backups with a password.</b> They open on any computer, and only with the password you chose.</li>
+        <li><b>No ads and no tracking.</b> That goes for this page, too.</li>
+      </ul>
+    </div>
+  </section>
+
+  <section class="band accounts" id="accounts">
+    <h2>What works today</h2>
+    <p class="intro">Layla is young. This is where it stands, so you know before you install.</p>
+    <table>
+      <thead><tr><th>Account</th><th>How it connects</th><th>Good to know</th></tr></thead>
+      <tbody>
+        <tr><td>Company Exchange</td><td>Exchange Web Services</td><td>Tested with a live company server, with calendar, tasks and contacts.</td></tr>
+        <tr><td>Gmail</td><td>App password</td><td>You create one in your Google account. Newer and less tested.</td></tr>
+        <tr><td>Other mail services</td><td>IMAP or POP3</td><td>Supported, but newer and less tested. New mail is fetched at intervals.</td></tr>
+        <tr><td>Outlook.com and Microsoft 365</td><td>Microsoft sign-in</td><td>Not ready in this download: it needs an app registration of your own.</td></tr>
+      </tbody>
+    </table>
+  </section>
+
+  <section class="band install" id="install">
+    <div>
+      <h2>Install Layla</h2>
+      <ol>
+        <li><b>Download and open the file.</b> Everything Layla needs is inside, and you don't need to be an administrator.</li>
+        <li><b>Let it past Windows.</b> Windows may say the publisher is unknown, because the installer isn't signed yet. If you're happy to go on, choose “More info”, then “Run anyway”.</li>
+        <li><b>Add your account.</b> Layla fills in the settings for well-known mail services.</li>
+      </ol>
+      <p><a class="button" href="https://github.com/Feldzpar/layla-mail/releases/latest/download/Layla-Setup.exe">Download for Windows</a></p>
+      <p class="small">To check your copy, compare its SHA-256 with the one on the <a href="https://github.com/Feldzpar/layla-mail/releases/latest">release page</a>. To update, run a newer installer. Uninstalling leaves your mail where it is.</p>
+    </div>
+  </section>
+</main>
+
+<footer class="band">
+  <span class="brand"><img src="img/layla.svg" width="32" height="32" alt="" loading="lazy"><span>Layla</span></span>
+  <p>© 2026 Layla Mail. All rights reserved. The people and messages in the pictures are made up.</p>
+  <p><a href="https://github.com/Feldzpar/layla-mail/issues">Report a problem</a> <a href="https://github.com/Feldzpar/layla-mail/releases">All versions</a> <a href="fonts/OFL.txt">Font licence</a></p>
+</footer>
+<script src="page.js"></script>
+</body>
+</html>
